@@ -2,31 +2,36 @@
   "channels": {
     "stable": {
       "launcher": {
-        "version": "2.6.1",
-        "fileName": "ChaosLauncher-2.6.1-setup.exe",
-        "url": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.1/ChaosLauncher-2.6.1-setup.exe",
-        "sha256": "eccc59835ad25403ea15595783e75fa5a8abf9e5fed216d98d81fb7e70871e0f",
-        "size": 6746035,
-        "publishedAt": "2026-11-25",
-        "notes": "- Server-Migration: ChaoscraftSMP ist auf einen neuen Anbieter umgezogen – neue Standardadresse chaoscraftsmp.mcsh.gg mit automatischer Migration bestehender Profile\n- Wartungs-Statusanzeige: Bei Wartungsarbeiten zeigen Home, Serverliste und Chaoscraft-Bereich transparent „🟡 IN WARTUNG“ statt „OFFLINE“\n- Moderner Minecraft-Launcher: Text und UI angepasst – Chaos Launcher ist dein vielseitiger Minecraft-Launcher für jedes Profil, jeden Modpack-Loader und alle Server\n- Zuverlässige Update-Infrastruktur: Release-Feed und Website-Links priorisieren die hochverfügbare Cloudflare-Infrastruktur",
-        "msiUrl": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.1/ChaosLauncher-2.6.1.msi",
-        "msiSha256": "c04c8cf0e70bc9adcf91ca9a9ddeb936cc4e982eb67bf495fee4b189afbc7d9a",
-        "portableUrl": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.1/ChaosLauncher-2.6.1-portable.zip",
-        "portableSha256": "cb59881f623677741ea65523a8fa501e41be9d24e80ba4a6d923ac4bcc85ad3e",
-        "portableSize": 8140883
+        "version": "2.6.2",
+        "fileName": "ChaosLauncher-2.6.2-setup.exe",
+        "url": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.2/ChaosLauncher-2.6.2-setup.exe",
+        "sha256": "9f5fcbbca2ce04142cc12cf9d8510a0810b508b9ff4098b0badbe93977386f64",
+        "size": 6744093,
+        "publishedAt": "2026-12-14",
+        "notes": "- Discord Rich Presence: Der Button „Chaos Launcher holen“ verlinkt jetzt direkt auf die offizielle Website (https://chaos-launcher.chaoscraft.workers.dev/) statt auf GitHub",
+        "msiUrl": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.2/ChaosLauncher-2.6.2.msi",
+        "msiSha256": "e09be65e73023812aaba873a93ddb2fcdd980a3a586104574ffbdd0ae4865cb1",
+        "portableUrl": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.2/ChaosLauncher-2.6.2-portable.zip",
+        "portableSha256": "96afe2eb0bb55894a43cd981d68dacbffde94e566c00f499adbbee8d4923fb42",
+        "portableSize": 8139790
       },
       "client": {
         "version": "2.8.5",
         "fileName": "chaos-client-2.8.5.jar",
-        "url": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.1/chaos-client-2.8.5.jar",
+        "url": "https://github.com/Schuhfinn55/chaos-launcher/releases/download/v2.6.2/chaos-client-2.8.5.jar",
         "sha256": "8f39447b52a569661a469e66ec6ed6e2bdffb0835d77140e15e50d55ba1c86a5",
         "size": 1654628,
-        "publishedAt": "2026-11-25",
+        "publishedAt": "2026-12-14",
         "notes": "Server-Tänze: Tippt jemand auf einem Server mit ChaosDances /dance, siehst du mit Chaos Client die echte Emote-Animation des Spielers (Kanal chaosclient:emote), Spieler ohne Client sehen die Server-Version. Dein eigener Server-Tanz bricht nicht mehr durch die Sprünge des Tanzes ab. Neue legendäre Wings Voltage (Blitzschwingen, animiert)."
       }
     }
   },
   "history": [
+    {
+      "version": "2.6.2",
+      "date": "2026-12-14",
+      "notes": "- Discord Rich Presence: Der Button „Chaos Launcher holen“ verlinkt jetzt direkt auf die offizielle Website (https://chaos-launcher.chaoscraft.workers.dev/) statt auf GitHub"
+    },
     {
       "version": "2.6.1",
       "date": "2026-11-25",
@@ -121,13 +126,8 @@
       "version": "2.1.4",
       "date": "2026-10-03",
       "notes": "- Großer Update-Dialog direkt nach dem Start mit Release-Notes und Ein-Klick-Installation\n- Discord-Button führt zur Website"
-    },
-    {
-      "version": "2.1.3",
-      "date": "2026-10-03",
-      "notes": "- Discord-Button „Chaos Launcher holen“ führt jetzt zu chaoslauncher.duckdns.org"
     }
   ],
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-14",
   "downloads": "github"
 }

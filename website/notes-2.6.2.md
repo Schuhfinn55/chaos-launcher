@@ -1,0 +1,1 @@
+- Discord Rich Presence: Der Button „Chaos Launcher holen“ verlinkt jetzt direkt auf die offizielle Website (https://chaos-launcher.chaoscraft.workers.dev/) statt auf GitHub

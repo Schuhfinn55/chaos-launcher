@@ -71,8 +71,8 @@ fn connect(app_id: &str) -> bool {
     true
 }
 
-/// Link im Discord-Button: GitHub-Repo (immer erreichbar, verlinkt Website + Downloads).
-const LAUNCHER_URL: &str = crate::updater::GITHUB_REPO_URL;
+/// Link im Discord-Button: Website des Chaos Launchers auf Cloudflare Workers.
+const LAUNCHER_URL: &str = "https://chaos-launcher.chaoscraft.workers.dev/";
 static STARTED_AT: LazyLock<i64> = LazyLock::new(|| crate::system::now_secs());
 
 /// Setzt den Status "Im Launcher".
